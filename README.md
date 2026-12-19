@@ -23,6 +23,40 @@
 
 ---
 
+## 📌 Projets épinglés
+
+<!-- PINNED-REPOS:START -->
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Archivist-Atlas/NupStudio">NupStudio</a></h3>
+      <p>Petit projet de recompilation de jeux Switch 2 en version PC</p>
+      <p>
+        <img src="https://img.shields.io/static/v1?label=Lang&message=Python&color=3572A5&labelColor=0f172a&style=flat-square" alt="Python" />
+        <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=1&color=1e293b&labelColor=0f172a&style=flat-square" alt="1 star" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Archivist-Atlas/gta-vi-astral">gta-vi-astral</a></h3>
+      <p>Mon propre recompiler GTA VI</p>
+      <p>
+        <img src="https://img.shields.io/static/v1?label=Lang&message=Go&color=00ADD8&labelColor=0f172a&style=flat-square" alt="Go" />
+        <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=9&color=1e293b&labelColor=0f172a&style=flat-square" alt="9 stars" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Archivist-Atlas/WildShotAR">WildShotAR</a></h3>
+      <p>Petit jeu mobile</p>
+      <p>
+        <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=0&color=1e293b&labelColor=0f172a&style=flat-square" alt="0 stars" />
+      </p>
+    </td>
+  </tr>
+</table>
+<!-- PINNED-REPOS:END -->
+
+---
+
 ## `whoami` — Qui se cache derrière Archivist-Atlas ?
 
 ```json
