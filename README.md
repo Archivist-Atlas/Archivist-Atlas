@@ -51,6 +51,7 @@
       <h3><a href="https://github.com/Archivist-Atlas/WildShotAR">WildShotAR</a></h3>
       <p>Petit jeu mobile</p>
       <p>
+        <img src="https://img.shields.io/static/v1?label=Lang&message=C%23&color=7355dd&labelColor=0f172a&style=flat-square" alt="C#" />
         <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=0&color=1e293b&labelColor=0f172a&style=flat-square" alt="0 stars" />
       </p>
     </td>
