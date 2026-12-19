@@ -26,9 +26,10 @@
 ## 📌 Projets épinglés
 
 <!-- PINNED-REPOS:START -->
-<table width="100%">
+<table>
   <tr>
-    <td width="33%" valign="top">
+    <td valign="top">
+      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
       <h3><a href="https://github.com/Archivist-Atlas/NupStudio">NupStudio</a></h3>
       <p>Petit projet de recompilation de jeux Switch 2 en version PC</p>
       <p>
@@ -36,7 +37,8 @@
         <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=1&color=1e293b&labelColor=0f172a&style=flat-square" alt="1 star" />
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td valign="top">
+      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
       <h3><a href="https://github.com/Archivist-Atlas/gta-vi-astral">gta-vi-astral</a></h3>
       <p>Mon propre recompiler GTA VI</p>
       <p>
@@ -44,7 +46,8 @@
         <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=9&color=1e293b&labelColor=0f172a&style=flat-square" alt="9 stars" />
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td valign="top">
+      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
       <h3><a href="https://github.com/Archivist-Atlas/WildShotAR">WildShotAR</a></h3>
       <p>Petit jeu mobile</p>
       <p>
@@ -137,23 +140,26 @@ flowchart LR
 
 ## Explorer l'écosystème
 
-<table width="100%">
+<table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center">
+      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
       <h3>🛡️ Cyrhades</h3>
       <p>Compte GitHub principal<br/>Cybersécurité &amp; Dev</p>
       <a href="https://github.com/Cyrhades">
         <img src="https://img.shields.io/badge/Visiter_Cyrhades-0f172a?style=flat-square&logo=github&logoColor=38bdf8" alt="Visiter Cyrhades" />
       </a>
     </td>
-    <td align="center" width="33%">
+    <td align="center">
+      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
       <h3>👁️ Hack-oeil</h3>
       <p>Auto-entreprise<br/>Site officiel &amp; services</p>
       <a href="https://hack-oeil.fr/">
         <img src="https://img.shields.io/badge/Ouvrir_hack--oeil.fr-0f172a?style=flat-square&logo=googlechrome&logoColor=2dd4bf" alt="Ouvrir hack-oeil.fr" />
       </a>
     </td>
-    <td align="center" width="33%">
+    <td align="center">
+      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
       <h3>✨ CV en Mode AR</h3>
       <p>Parcours &amp; compétences<br/>Expérience interactive</p>
       <a href="https://cv.hack-oeil.fr/?mode=ar">

@@ -41,7 +41,7 @@ function escapeHtml(str) {
     .replaceAll('"', "&quot;");
 }
 
-function renderCard(repo, widthPct) {
+function renderCard(repo, spacerWidth) {
   const name = escapeHtml(repo.name);
   const url = escapeHtml(repo.url);
   const desc = escapeHtml(repo.description || "Projet développé avec des agents IA.");
@@ -62,7 +62,8 @@ function renderCard(repo, widthPct) {
   );
 
   return [
-    `    <td width="${widthPct}%" valign="top">`,
+    `    <td valign="top">`,
+    `      <img src="./assets/spacer.svg" width="${spacerWidth}" height="1" alt="" />`,
     `      <h3><a href="${url}">${name}</a></h3>`,
     `      <p>${desc}</p>`,
     `      <p>`,
@@ -78,19 +79,19 @@ function renderTable(repos) {
   }
 
   const cols = repos.length === 1 ? 1 : repos.length === 2 || repos.length === 4 ? 2 : 3;
-  const widthPct = Math.floor(100 / cols);
+  const spacerWidth = Math.floor(900 / cols);
   const rows = [];
 
   for (let i = 0; i < repos.length; i += cols) {
     const slice = repos.slice(i, i + cols);
-    const cells = slice.map((repo) => renderCard(repo, widthPct));
+    const cells = slice.map((repo) => renderCard(repo, spacerWidth));
     while (cells.length < cols) {
-      cells.push(`    <td width="${widthPct}%" valign="top"></td>`);
+      cells.push(`    <td valign="top">\n      <img src="./assets/spacer.svg" width="${spacerWidth}" height="1" alt="" />\n    </td>`);
     }
     rows.push(`  <tr>\n${cells.join("\n")}\n  </tr>`);
   }
 
-  return `<table width="100%">\n${rows.join("\n")}\n</table>`;
+  return `<table>\n${rows.join("\n")}\n</table>`;
 }
 
 async function main() {
