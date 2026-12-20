@@ -33,7 +33,7 @@
       <p>Petit projet de recompilation de jeux Switch 2 en version PC</p>
       <p>
         <img src="https://img.shields.io/static/v1?label=Lang&message=Python&color=3572A5&labelColor=0f172a&style=flat-square" alt="Python" />
-        <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=1&color=1e293b&labelColor=0f172a&style=flat-square" alt="1 star" />
+        <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=2&color=1e293b&labelColor=0f172a&style=flat-square" alt="2 stars" />
       </p>
     </td>
     <td valign="top">
