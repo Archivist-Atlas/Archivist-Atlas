@@ -13,7 +13,6 @@
   <a href="https://cv.hack-oeil.fr/?mode=ar">
     <img src="https://img.shields.io/badge/CV_Interactif-Mode_AR-0b1224?style=for-the-badge&logo=read-the-docs&logoColor=818cf8" alt="CV Mode AR" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-AI_Agents_%26_Cyber-0b1224?style=for-the-badge&logo=openai&logoColor=38bdf8" alt="AI Agents & Cybersecurity" />
 </div>
 
 ---
