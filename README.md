@@ -28,7 +28,7 @@
 <table>
   <tr>
     <td valign="top">
-      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
+      <img src="./assets/spacer.svg" width="450" height="1" alt="" />
       <h3><a href="https://github.com/Archivist-Atlas/NupStudio">NupStudio</a></h3>
       <p>Petit projet de recompilation de jeux Switch 2 en version PC</p>
       <p>
@@ -37,7 +37,7 @@
       </p>
     </td>
     <td valign="top">
-      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
+      <img src="./assets/spacer.svg" width="450" height="1" alt="" />
       <h3><a href="https://github.com/Archivist-Atlas/gta-vi-astral">gta-vi-astral</a></h3>
       <p>Mon propre recompiler GTA VI</p>
       <p>
@@ -45,13 +45,24 @@
         <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=9&color=1e293b&labelColor=0f172a&style=flat-square" alt="9 stars" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td valign="top">
-      <img src="./assets/spacer.svg" width="300" height="1" alt="" />
+      <img src="./assets/spacer.svg" width="450" height="1" alt="" />
       <h3><a href="https://github.com/Archivist-Atlas/WildShotAR">WildShotAR</a></h3>
       <p>Petit jeu mobile</p>
       <p>
         <img src="https://img.shields.io/static/v1?label=Lang&message=C%23&color=7355dd&labelColor=0f172a&style=flat-square" alt="C#" />
         <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=1&color=1e293b&labelColor=0f172a&style=flat-square" alt="1 star" />
+      </p>
+    </td>
+    <td valign="top">
+      <img src="./assets/spacer.svg" width="450" height="1" alt="" />
+      <h3><a href="https://github.com/Archivist-Atlas/DUSTLAND">DUSTLAND</a></h3>
+      <p>Petit jeu de cowboy sur mobile</p>
+      <p>
+        <img src="https://img.shields.io/static/v1?label=Lang&message=C%23&color=7355dd&labelColor=0f172a&style=flat-square" alt="C#" />
+        <img src="https://img.shields.io/static/v1?label=%E2%98%85&message=0&color=1e293b&labelColor=0f172a&style=flat-square" alt="0 stars" />
       </p>
     </td>
   </tr>
